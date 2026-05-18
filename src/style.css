@@ -1,0 +1,38 @@
+/* ── Exact ROM tool design tokens ── */
+:root {
+  --rom-bg:           #f0f4fb;
+  --rom-surface:      #ffffff;
+  --rom-surface-alt:  #eaf0fb;
+  --rom-border:       #c4cede;
+  --rom-readonly:     #eaeff8;
+  --rom-text:         #1a2133;
+  --rom-text-muted:   #4a5a78;
+  --rom-text-faint:   #8a9ab8;
+
+  --rom-accent:       #1a5fb4;
+  --rom-accent-bg:    #e8f0fe;
+  --rom-accent-dark:  #1248a0;
+  --rom-info:         #185fa5;
+  --rom-info-bg:      #e6f1fb;
+  --rom-warn:         #854f0b;
+  --rom-warn-bg:      #faeeda;
+  --rom-danger:       #c0392b;
+
+  --rom-header-bg:    #1a3560;
+  --rom-header-text:  #ffffff;
+
+  --rom-radius:       8px;
+  --rom-radius-lg:    12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #app { height: 100%; }
+
+body {
+  background: var(--rom-bg);
+  color: var(--rom-text);
+  font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
